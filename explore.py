@@ -73,3 +73,9 @@ print(sales_subset.head())
 
 print("\nShape of the New DataFrame:")
 print(sales_subset.shape)
+
+# Exercise 8: Save DataFrame
+
+df.to_csv('data/explored.csv', index=False)
+
+print("\nExercise 8: File saved successfully!")
