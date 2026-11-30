@@ -34,3 +34,14 @@ top_revenue = df.sort_values('revenue', ascending=False).head(5)
 
 print("\nExercise 3: Top 5 Orders by Revenue")
 print(top_revenue)
+
+# Exercise 4: Two-condition filter
+
+big_south = df[(df['region'] == 'South') & (df['revenue'] > 1000)]
+
+print("\nExercise 4: South Region Orders with Revenue Over $1000")
+print("Number of orders:")
+print(len(big_south))
+
+print("\nFirst 5 orders:")
+print(big_south.head())
