@@ -27,3 +27,10 @@ print(len(south))
 
 print("\nFirst 5 South orders:")
 print(south.head())
+
+# Exercise 3: Top 5 by revenue
+
+top_revenue = df.sort_values('revenue', ascending=False).head(5)
+
+print("\nExercise 3: Top 5 Orders by Revenue")
+print(top_revenue)
