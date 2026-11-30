@@ -45,3 +45,13 @@ print(len(big_south))
 
 print("\nFirst 5 orders:")
 print(big_south.head())
+
+# Exercise 5: A new column
+
+df['per_unit'] = df['revenue'] / df['quantity']
+
+print("\nExercise 5: DataFrame with Per-Unit Price")
+print(df.head())
+
+print("\nAverage Per-Unit Price:")
+print(df['per_unit'].mean())
