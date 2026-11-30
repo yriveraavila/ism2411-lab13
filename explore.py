@@ -63,3 +63,13 @@ print(df['region'].unique())
 
 print("\nNumber of Orders per Region:")
 print(df['region'].value_counts())
+
+# Exercise 7: Select Columns
+
+sales_subset = df[['region', 'product', 'revenue']]
+
+print("\nExercise 7: Selected Columns")
+print(sales_subset.head())
+
+print("\nShape of the New DataFrame:")
+print(sales_subset.shape)
