@@ -55,3 +55,11 @@ print(df.head())
 
 print("\nAverage Per-Unit Price:")
 print(df['per_unit'].mean())
+
+# Exercise 6: Unique values
+
+print("\nExercise 6: Unique Regions")
+print(df['region'].unique())
+
+print("\nNumber of Orders per Region:")
+print(df['region'].value_counts())
